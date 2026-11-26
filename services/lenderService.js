@@ -2243,7 +2243,7 @@ async function sendToKamakshiMoney(lead) {
 
 // RuleMudra OfferAPI — POST /partner/v1/offer   (lender key: rulemudraoffer)
 const RULEMUDRA_BASE_URL = process.env.RULEMUDRA_BASE_URL || 'https://api-backend-web.rulemudra.com';
-const RULEMUDRA_API_KEY = process.env.RULEMUDRA_API_KEY || 'rm_live_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx';
+const RULEMUDRA_API_KEY = process.env.RULEMUDRA_API_KEY || 'rm_live_002bee17d1587b20a18d14d240932f30';
 const RULEMUDRA_MAX_ATTEMPTS = 3;
 const RULEMUDRA_RETRY_CODES = new Set(['RATE_LIMIT_MINUTE', 'RATE_LIMIT_UNAVAILABLE', 'BRE_UNAVAILABLE']);
 const PAN_RE = /^[A-Z]{5}[0-9]{4}[A-Z]$/;
