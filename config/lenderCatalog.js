@@ -543,6 +543,18 @@ const LENDER_CATALOG = {
     prepayment: 'Nil', disbursal: 'Same day',
     docs: ['PAN', 'Aadhaar', 'Bank Statement'],
   },
+
+  turantpaisa: {
+    code: 'turantpaisa',
+    name: 'Turant Paisa', logo: '/turantpaisa-logo.png',
+    maxAmount: 100000, minInterest: 36,
+    processingTime: '0-1 Day', approval: 'GOOD',
+    website: 'https://www.turantpaisa.in/short-term-loan/?utm_source=Ratecut&utm_campaign=Ratecut&utm_medium={partner_ref}&UTM_Partner_ReferenceID={partner_ref}',
+    apr: 24,  type: 'Fintech · Quick',
+    rateRange: '15% – 20% p.a.', processingFee: 'Upto 5% of loan amount',
+    prepayment: 'Nil', disbursal: 'Same day',
+    docs: ['PAN', 'Aadhaar', 'Bank Statement'],
+  },
 };
 
 const DEFAULT_LENDER_ORDER = [
