@@ -20,6 +20,7 @@ const leadPortalRoutes = require('./routes/leadPortalRoutes');
 const leadbulkUploadRoutes = require('./routes/leadbulkUploadRoutes');
 const processLeadsRoutes = require('./routes/processLeadRoutes');
 const configRoutes = require('./routes/configRoutes');
+const ruleMudraTestRoutes = require('./routes/ruleMudraTestRoutes');
 const whatsappCampaignRoutes = require('./routes/whatsappCampaignRoutes');
 
 const app = express();
@@ -56,6 +57,7 @@ app.use('/api/v1/lendportal', leadPortalRoutes);
 app.use('/api/v1/bulk-upload', leadbulkUploadRoutes);
 app.use('/api/v1/process-leads', processLeadsRoutes);
 app.use('/api/v1/config', configRoutes);
+app.use('/api/v1/rulemudra-test', ruleMudraTestRoutes);
 app.use('/api/v1/whatsapp-campaigns', whatsappCampaignRoutes);
 
 // rcsScheduler.init();
