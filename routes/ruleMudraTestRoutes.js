@@ -1,16 +1,3 @@
-// routes/ruleMudraTestRoutes.js
-// Admin-only test endpoints for the RuleMudra OfferAPI. Calls go out FROM THIS
-// SERVER, so they pass RuleMudra's IP allowlist (Postman on a laptop does not).
-// The RuleMudra key stays on the server (config.env RULEMUDRA_API_KEY).
-// Every route needs header  x-admin-key: <ADMIN_KEY>.
-//
-//   GET  /api/v1/rulemudra-test/my-ip            → this server's outgoing IP (give it to RuleMudra)
-//   POST /api/v1/rulemudra-test/offer            → body passed as-is to POST /partner/v1/offer
-//   GET  /api/v1/rulemudra-test/offer/:offerRef  → GET /partner/v1/offer/{offer_ref}
-//   POST /api/v1/rulemudra-test/bulk             → body passed as-is to POST /partner/v1/offer/bulk
-//   GET  /api/v1/rulemudra-test/batch/:batchRef  → GET /partner/v1/offer/batch/{batch_ref}
-//   POST /api/v1/rulemudra-test/lead/:leadId     → runs the REAL integration (sendToRuleMudraOffer)
-//                                                  on one lead from the leads table and saves the log
 const express = require('express');
 const axios = require('axios');
 
@@ -24,7 +11,7 @@ router.use((req, res, next) => {
 });
 
 async function forward(res, method, path, data) {
-  const key = process.env.RULEMUDRA_API_KEY;
+  const key = "rm_live_002bee17d1587b20a18d14d240932f30";
   if (!key) return res.status(500).json({ success: false, message: 'RULEMUDRA_API_KEY is not set in config.env' });
   const t0 = Date.now();
   try {
